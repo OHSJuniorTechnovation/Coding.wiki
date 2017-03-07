@@ -1,1 +1,1 @@
-Welcome to the Coding wiki!
+Here you can create new page and post your code! Note: All of your code will not appear in the shaded box; make sure to look above it, for some of your code will be written in a regular font and can be easily ignored by accident. 
